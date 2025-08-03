@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrissur & Ernakulam Tourism | Cultural Heart of Kerala</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Thrissur & Ernakulam<span>Explorer</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Thrissur & Ernakulam</h1>
+            <p>Cultural Heart of Kerala - Where Tradition Meets Modernity</p>
+            <a href="#destinations" class="btn">Explore Destinations</a>
+        </div>
+        <div class="scroll-down" onclick="document.querySelector('#about').scrollIntoView({ behavior: 'smooth' })">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Thrissur & Ernakulam</h2>
+                <p>Discover the cultural and commercial capitals of Kerala</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>The Twin Jewels of Central Kerala</h3>
+                    <p>Thrissur, known as the Cultural Capital of Kerala, is famous for its rich traditions, magnificent temples, and the spectacular Thrissur Pooram festival. The city is built around a hillock crowned by the Vadakkumnathan Temple, which dates back to the 12th century. Thrissur is also home to Kerala's first church (Mar Thoma Church) and mosque (Cheraman Juma Masjid).</p>
+                    <p>Ernakulam, the commercial hub of Kerala, is a vibrant blend of tradition and modernity. It serves as the gateway to Kerala's backwaters and is home to Fort Kochi with its colonial architecture, the bustling Marine Drive, and the famous Chinese fishing nets. Ernakulam is also known for its cosmopolitan culture, excellent cuisine, and thriving art scene.</p>
+                    <p>Together, these districts offer a complete Kerala experience - from ancient temples and churches to modern malls and IT parks, from traditional kathakali performances to contemporary art galleries, and from serene backwaters to bustling city life.</p>
+                    <a href="#destinations" class="btn">Explore Destinations</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Fmobile%2Fvadakkumnathan-temple-1724428338_1effaab0639db5516a7b.webp&w=640&q=75" alt="Vadakkumnathan Temple in Thrissur">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Top Destinations</h2>
+                <p>Discover the most stunning attractions in Thrissur & Ernakulam</p>
+            </div>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cultural">Cultural</button>
+                <button class="filter-btn" data-filter="historical">Historical</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="modern">Modern</button>
+            </div>
+            <div class="destinations-grid" id="destinationsContainer">
+                <!-- Destination cards will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Gallery</h2>
+                <p>Capturing the essence of Thrissur & Ernakulam</p>
+            </div>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Flarge-desktop%2Fcaparisoned-elephants-and-energetic-crowd-at-thrissur-pooram-celebrations-1728570496_5b57e06588032282095e.webp&w=1920&q=75" alt="Thrissur Pooram">
+                    <div class="caption">Thrissur Pooram Festival</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Flarge-desktop%2Fathirappilly-thrissur-1728386577_575be728d7ab19e076d6.webp&w=1920&q=75" alt="Athirappilly Waterfalls">
+                    <div class="caption">Athirappilly Waterfalls</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Flarge-desktop%2Ffort-kochi-1727493941_56d64b0f511882716463.webp&w=1920&q=75" alt="Fort Kochi">
+                    <div class="caption">Fort Kochi</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Fmobile%2Fmarine-drive-1720602497_bb24b834112fa8785858.webp&w=640&q=75" alt="Marine Drive Kochi">
+                    <div class="caption">Marine Drive Kochi</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Fmobile%2Fvadakkumnathan-temple-1724428338_1effaab0639db5516a7b.webp&w=640&q=75" alt="Vadakkumnathan Temple">
+                    <div class="caption">Vadakkumnathan Temple</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Fmobile%2Fcherai-beach-1720884111_5a474b8cda7fa1a7ef6b.webp&w=1080&q=75" alt="Cherai Beach">
+                    <div class="caption">Cherai Beach</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Traveler Experiences</h2>
+                <p>What visitors say about Thrissur & Ernakulam</p>
+            </div>
+            <div class="testimonial-container">
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">Witnessing Thrissur Pooram was the most spectacular cultural experience of my life! The energy of the elephant procession, the synchronized percussion performances, and the fireworks were absolutely breathtaking. The Vadakkumnathan Temple provided a majestic backdrop to this unforgettable festival.</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah Williams">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Williams</h4>
+                            <p>Cultural Enthusiast, UK</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">Fort Kochi is a photographer's paradise! The Chinese fishing nets at sunset, the colonial architecture, the spice markets - every corner tells a story. We took a heritage walk that brought the fascinating history of this port city to life. The blend of Portuguese, Dutch, and British influences is remarkable.</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="David Chen">
+                        </div>
+                        <div class="author-info">
+                            <h4>David Chen</h4>
+                            <p>Photographer, Singapore</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">Athirappilly Waterfalls left us speechless! Known as the 'Niagara of India', the sheer power and beauty of these falls are incredible. We trekked through the surrounding rainforest and spotted several endemic bird species. The nearby Vazhachal Falls were equally stunning. A must-visit for nature lovers!</p>
+                    <div class="testimonial-author">
+                        <div class="author-image">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Maria Garcia">
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria Garcia</h4>
+                            <p>Nature Lover, Spain</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="nav-dot active"></button>
+                    <button class="nav-dot"></button>
+                    <button class="nav-dot"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Thrissur & Ernakulam Explorer</h3>
+                    <p>Your ultimate guide to exploring the cultural and commercial capitals of Kerala. Discover ancient traditions, modern attractions, and unforgettable experiences.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    
+                    <div class="helpline-section">
+                        <h4><i class="fas fa-phone-volume"></i> Tourism Helpline</h4>
+                        <p><i class="fas fa-phone"></i> +91 487 236 3636 (Thrissur)</p>
+                        <p><i class="fas fa-phone"></i> +91 484 235 3232 (Ernakulam)</p>
+                        <p><i class="fas fa-envelope"></i> help@keralatourism.org</p>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+                        <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+                        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Popular Destinations</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="destination-link" data-id="0"><i class="fas fa-map-marker-alt"></i> Thrissur Pooram</a></li>
+                        <li><a href="#" class="destination-link" data-id="1"><i class="fas fa-map-marker-alt"></i> Athirappilly Waterfalls</a></li>
+                        <li><a href="#" class="destination-link" data-id="2"><i class="fas fa-map-marker-alt"></i> Fort Kochi</a></li>
+                        <li><a href="#" class="destination-link" data-id="3"><i class="fas fa-map-marker-alt"></i> Marine Drive</a></li>
+                        <li><a href="#" class="destination-link" data-id="4"><i class="fas fa-map-marker-alt"></i> Vadakkumnathan Temple</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> District Tourism Promotion Council, Thrissur, Kerala 680001</p>
+                    <p><i class="fas fa-map-marker-alt"></i> District Tourism Promotion Council, Ernakulam, Kerala 682011</p>
+                    <p><i class="fas fa-phone"></i> +91 487 236 3636 (Thrissur)</p>
+                    <p><i class="fas fa-phone"></i> +91 484 235 3232 (Ernakulam)</p>
+                    <p><i class="fas fa-envelope"></i> info@thrissurekmexplorer.com</p>
+                    <a href="#" class="btn" style="margin-top: 15px;">Get Travel Guide</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Thrissur & Ernakulam Explorer. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> for Kerala Tourism</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
