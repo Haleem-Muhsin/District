@@ -1,4 +1,6 @@
 // Destination Data with Google Maps links, restaurants and stays
+let currentDistrict = 'both';
+
 const destinations = [
     {
         id: 0,
@@ -190,7 +192,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // Generate destination cards
-function generateDestinationCards(destinationsArray) {
+function generateDestinationCards(destinationsArray = destinations) {
     destinationsContainer.innerHTML = '';
     
     destinationsArray.forEach(destination => {
@@ -362,12 +364,24 @@ function addEventListeners() {
             this.classList.add('active');
             
             const filter = this.getAttribute('data-filter');
-            
+            let filteredDestinations = destinations;
+        
+        // Apply district filter if on index page
+            if (window.location.pathname.includes('thrissur.html')) {
+                filteredDestinations = destinations.filter(dest => 
+                    dest.id === 0 || dest.id === 1 || dest.id === 4 || dest.id === 7
+                );
+            } else if (window.location.pathname.includes('ernakulam.html')) {
+                filteredDestinations = destinations.filter(dest => 
+                    dest.id === 2 || dest.id === 3 || dest.id === 5 || dest.id === 6
+                );
+            }
+        
             if (filter === 'all') {
-                generateDestinationCards(destinations);
+                generateDestinationCards(filteredDestinations);
             } else {
-                const filtered = destinations.filter(dest => dest.category === filter);
-                generateDestinationCards(filtered);
+                const categoryFiltered = filteredDestinations.filter(dest => dest.category === filter);
+                generateDestinationCards(categoryFiltered);
             }
         });
     });

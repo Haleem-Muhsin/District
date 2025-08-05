@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ernakulam Tourism | Commercial Hub of Kerala</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Ernakulam<span>Explorer</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Ernakulam</h1>
+            <p>Commercial Hub of Kerala - Where Tradition Meets Modernity</p>
+            <a href="#destinations" class="btn">Explore Destinations</a>
+        </div>
+        <div class="scroll-down" onclick="document.querySelector('#about').scrollIntoView({ behavior: 'smooth' })">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Ernakulam</h2>
+                <p>Discover the commercial capital of Kerala</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>The Gateway to Kerala</h3>
+                    <p>Ernakulam, the commercial hub of Kerala, is a vibrant blend of tradition and modernity. It serves as the gateway to Kerala's backwaters and is home to Fort Kochi with its colonial architecture, the bustling Marine Drive, and the famous Chinese fishing nets.</p>
+                    <p>Ernakulam is known for its cosmopolitan culture, excellent cuisine, and thriving art scene. The district includes Willingdon Island, numerous backwater stretches, and some of Kerala's most progressive urban developments.</p>
+                    <p>From historic Jewish quarters to modern IT parks, from traditional Kathakali to contemporary art galleries, Ernakulam offers a microcosm of Kerala's diversity and progress.</p>
+                    <a href="#destinations" class="btn">Explore Destinations</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://www.keralatourism.org/_next/image/?url=http%3A%2F%2F127.0.0.1%2Fktadmin%2Fimg%2Fpages%2Flarge-desktop%2Ffort-kochi-1727493941_56d64b0f511882716463.webp&w=1920&q=75" alt="Fort Kochi in Ernakulam">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Top Destinations in Ernakulam</h2>
+                <p>Discover the most stunning attractions in Ernakulam</p>
+            </div>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="historical">Historical</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="modern">Modern</button>
+            </div>
+            <div class="destinations-grid" id="destinationsContainer">
+                <!-- Destination cards will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Rest of the sections (Gallery, Testimonials, Footer) remain similar to index.html -->
+    <!-- Just update content to be Ernakulam-specific -->
+    
+    <script src="script.js"></script>
+    <script>
+        // Filter destinations to only show Ernakulam ones
+        const ernakulamDestinations = destinations.filter(dest => 
+            dest.id === 2 || dest.id === 3 || dest.id === 5 || dest.id === 6
+        );
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            generateDestinationCards(ernakulamDestinations);
+            addEventListeners();
+            initTestimonialSlider();
+        });
+    </script>
+</body>
+</html>
